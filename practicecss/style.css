@@ -1,0 +1,210 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #fffaf2;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #5c3020;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #ffd699;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #f3dfc1;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero-small {
+    font-size: 18px;
+    color: #795548;
+}
+
+.hero-title {
+    font-size: 50px;
+    color: #5c3020;
+    margin: 10px 0;
+}
+
+.hero-text {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #8b4513;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #5c3020;
+}
+
+/* Common Section */
+.section {
+    padding: 50px 40px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #5c3020;
+    margin-bottom: 25px;
+}
+
+/* About Section */
+.about-text {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* Light Background */
+.section-light {
+    background-color: #f8ead8;
+}
+
+/* Menu Cards */
+.card {
+    display: inline-block;
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    margin: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    vertical-align: top;
+}
+
+.card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.card-title {
+    color: #5c3020;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: block;
+    color: #8b4513;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.tag {
+    display: none;
+}
+
+/* Student Offer */
+.offer {
+    background-color: #8b4513;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.offer-text {
+    font-size: 18px;
+}
+
+/* Reviews */
+.reviews-box {
+    background-color: #f8ead8;
+    max-width: 700px;
+    height: 180px;
+    overflow: scroll;
+    margin: auto;
+    padding: 15px;
+    border: 1px solid #d6b99b;
+    border-radius: 8px;
+}
+
+.review {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.reviewer {
+    color: #8b4513;
+    font-weight: bold;
+}
+
+/* Contact Section */
+.info-box {
+    display: inline-block;
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 8px;
+    vertical-align: top;
+}
+
+.info-title {
+    color: #5c3020;
+    margin-bottom: 10px;
+}
+
+.closed {
+    color: red;
+    font-weight: bold;
+}
+
+.secret {
+    visibility: hidden;
+}
+
+/* Footer */
+.footer {
+    background-color: #5c3020;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
